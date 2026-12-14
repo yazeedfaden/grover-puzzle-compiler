@@ -1,0 +1,41 @@
+// Grammar of the puzzle language (LALR). See docs/language.md.
+
+start: statement*
+
+?statement: decl | let_stmt | require_stmt
+
+decl: "uint" NAME ":" INT ";"
+let_stmt: "let" NAME "=" expr ";"
+require_stmt: "require" expr ";"
+
+?expr: or_expr
+
+?or_expr: and_expr
+        | or_expr "or" and_expr            -> or_expr
+
+?and_expr: not_expr
+         | and_expr "and" not_expr         -> and_expr
+
+?not_expr: cmp_expr
+         | "not" not_expr                  -> not_expr
+
+?cmp_expr: sum_expr
+         | sum_expr CMP_OP sum_expr                       -> compare
+         | sum_expr CMP_OP sum_expr (CMP_OP sum_expr)+    -> chained_compare
+
+?sum_expr: atom
+         | sum_expr "+" atom               -> add
+
+?atom: INT                                 -> literal
+     | NAME                                -> name
+     | "(" expr ")"
+
+CMP_OP: "==" | "!=" | "<=" | "<" | ">=" | ">"
+INT: /0b[01]+|0x[0-9a-fA-F]+|[0-9]+/
+// Keywords are excluded from NAME so `and`, `not` and friends never lex as identifiers.
+NAME: /(?!(?:uint|let|require|and|or|not)\b)[A-Za-z_][A-Za-z0-9_]*/
+
+COMMENT: /\/\/[^\n]*/
+%import common.WS
+%ignore WS
+%ignore COMMENT

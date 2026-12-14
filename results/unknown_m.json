@@ -1,0 +1,90 @@
+{
+ "assignments": 128,
+ "runs": 400,
+ "rows": [
+  {
+   "solutions": 1,
+   "known": 9.04,
+   "unknown_mean": 17.698,
+   "unknown_stderr": 0.486,
+   "guessing": 128.0
+  },
+  {
+   "solutions": 2,
+   "known": 7.024,
+   "unknown_mean": 12.182,
+   "unknown_stderr": 0.361,
+   "guessing": 64.0
+  },
+  {
+   "solutions": 3,
+   "known": 6.087,
+   "unknown_mean": 9.973,
+   "unknown_stderr": 0.302,
+   "guessing": 42.667
+  },
+  {
+   "solutions": 4,
+   "known": 5.004,
+   "unknown_mean": 8.51,
+   "unknown_stderr": 0.261,
+   "guessing": 32.0
+  },
+  {
+   "solutions": 6,
+   "known": 4.007,
+   "unknown_mean": 6.625,
+   "unknown_stderr": 0.189,
+   "guessing": 21.333
+  },
+  {
+   "solutions": 8,
+   "known": 4.161,
+   "unknown_mean": 5.793,
+   "unknown_stderr": 0.18,
+   "guessing": 16.0
+  },
+  {
+   "solutions": 12,
+   "known": 3.001,
+   "unknown_mean": 4.503,
+   "unknown_stderr": 0.151,
+   "guessing": 10.667
+  },
+  {
+   "solutions": 16,
+   "known": 3.174,
+   "unknown_mean": 3.815,
+   "unknown_stderr": 0.103,
+   "guessing": 8.0
+  },
+  {
+   "solutions": 24,
+   "known": 2.107,
+   "unknown_mean": 3.112,
+   "unknown_stderr": 0.079,
+   "guessing": 5.333
+  },
+  {
+   "solutions": 32,
+   "known": 2.0,
+   "unknown_mean": 2.765,
+   "unknown_stderr": 0.071,
+   "guessing": 4.0
+  },
+  {
+   "solutions": 48,
+   "known": 2.37,
+   "unknown_mean": 2.513,
+   "unknown_stderr": 0.092,
+   "guessing": 2.667
+  },
+  {
+   "solutions": 64,
+   "known": 2.0,
+   "unknown_mean": 2.38,
+   "unknown_stderr": 0.112,
+   "guessing": 2.0
+  }
+ ]
+}
